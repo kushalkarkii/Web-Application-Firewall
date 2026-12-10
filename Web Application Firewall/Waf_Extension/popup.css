@@ -1,0 +1,56 @@
+.popup-container {
+  width: 300px;
+  padding: 20px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #181818;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+h2 {
+  margin-top: 0;
+  font-size: 1.3em;
+  text-align: center;
+}
+h3 {
+  margin-bottom: 8px;
+  font-size: 1.1em;
+}
+#detections-list {
+  list-style: none;
+  padding: 0;
+  max-height: 120px;
+  overflow-y: auto;
+}
+#detections-list li {
+  background: #282828;
+  margin-bottom: 6px;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 0.95em;
+  word-break: break-all;
+}
+#status {
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #4caf50;
+}
+.help-section {
+  margin-top: 18px;
+  background: #222;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.95em;
+}
+.help-section h4 {
+  margin: 0 0 6px 0;
+  font-size: 1em;
+  color: #4caf50;
+}
+.help-section code {
+  background: #333;
+  color: #ffb300;
+  padding: 2px 4px;
+  border-radius: 3px;
+} 
